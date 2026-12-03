@@ -37,12 +37,18 @@ ex:ArchivalItemShape
     sh:property [
         sh:path l0:positionInSequence ;
         sh:nodeKind sh:Literal ;
-        sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:severity sh:Violation ;
-        sh:message "Il numero di ordinamento dell'unità documentaria è obbligatorio: l0:positionInSequence deve essere materializzata"
         ] ;
-
+    sh:property [
+        sh:path a-arc:definitiveSequenceNumber ;
+        sh:nodeKind sh:Literal ;
+        sh:maxCount 1 ;
+        ] ;
+    sh:property [
+        sh:path a-arc:temporarySequenceNumber ;
+        sh:nodeKind sh:Literal ;
+        sh:maxCount 1 ;
+        ] ;
     sh:property [
         sh:path a-arc:hasArchivalReferenceCode ;
         sh:class a-arc:ArchivalReferenceCode ;

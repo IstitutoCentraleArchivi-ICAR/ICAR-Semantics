@@ -937,7 +937,7 @@
     <node id="n83">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="142.87776415465805" x="3228.5611179226707" y="659.5542549566277"/>
+          <y:Geometry height="44.0" width="142.87776415465805" x="3228.5611179226707" y="647.5933792237714"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="85.8125" x="28.532632077329254" xml:space="preserve" y="10.19921875">:Parchment</y:NodeLabel>
@@ -948,7 +948,7 @@
     <node id="n84">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="145.119237163251" x="3227.4403814183743" y="709.9608757328563"/>
+          <y:Geometry height="44.0" width="145.119237163251" x="3227.4403814183743" y="698.0"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="95.5859375" x="24.766649831625728" xml:space="preserve" y="10.19921875">:GraphicItem</y:NodeLabel>
@@ -959,7 +959,7 @@
     <node id="n85">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="147.48390296238586" x="3226.2580485188073" y="761.9741843616437"/>
+          <y:Geometry height="44.0" width="147.48390296238586" x="3226.2580485188073" y="543.5601674022928"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="124.0625" x="11.7107014811927" xml:space="preserve" y="10.19921875">:AudioVisualItem</y:NodeLabel>
@@ -970,7 +970,7 @@
     <node id="n86">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="149.25549481151074" x="3225.372252594245" y="814.1806734476315"/>
+          <y:Geometry height="44.0" width="149.25549481151074" x="3225.372252594245" y="488.4932495270559"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="131.1640625" x="9.045716155755144" xml:space="preserve" y="10.19921875">:CartographicItem</y:NodeLabel>
@@ -981,7 +981,7 @@
     <node id="n87">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="142.8777641546585" x="3228.5611179226707" y="608.0"/>
+          <y:Geometry height="44.0" width="142.8777641546585" x="3228.5611179226707" y="596.0391242671437"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="91.1796875" x="25.849038327329254" xml:space="preserve" y="10.19921875">:Photograph</y:NodeLabel>
@@ -992,7 +992,7 @@
     <node id="n88">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="152.123840315101" x="3223.033466165642" y="864.044768366346"/>
+          <y:Geometry height="44.0" width="152.123840315101" x="3223.9380798424495" y="756.3920491728878"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="86.6953125" x="32.7142639075505" xml:space="preserve" y="10.19921875">:Manuscript</y:NodeLabel>
@@ -1400,7 +1400,7 @@ cis:</y:NodeLabel>
     <node id="n120">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="44.0" width="152.123840315101" x="3223.9380798424495" y="922.971486752236"/>
+          <y:Geometry height="44.0" width="152.123840315101" x="3223.9380798424495" y="435.9090022588468"/>
           <y:Fill color="#FFFF00" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#000000" verticalTextPosition="bottom" visible="true" width="126.7421875" x="12.690826407550503" xml:space="preserve" y="10.19921875">:Correspondence</y:NodeLabel>
@@ -1416,6 +1416,18 @@ cis:</y:NodeLabel>
           <y:Fill color="#99CCFF" transparent="false"/>
           <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="r" textColor="#000000" verticalTextPosition="bottom" visible="true" width="123.1484375" x="9.572186010803307" xml:space="preserve" y="10.19921875">cis:CulturalEntity</y:NodeLabel>
+          <y:Shape type="roundrectangle"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n122">
+      <data key="d4" xml:space="preserve"/>
+      <data key="d6">
+        <y:ShapeNode>
+          <y:Geometry height="44.0" width="119.26036726758912" x="3900.3698163662057" y="218.0"/>
+          <y:Fill color="#99CCFF" transparent="false"/>
+          <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="r" textColor="#000000" verticalTextPosition="bottom" visible="true" width="115.1875" x="0.07286726758911755" xml:space="preserve" y="10.19921875">a-dd:Technique</y:NodeLabel>
           <y:Shape type="roundrectangle"/>
         </y:ShapeNode>
       </data>
@@ -2647,12 +2659,16 @@ core:description<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSi
     <edge id="e94" source="n83" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-71.43155159382832" sy="-5.325865121417792" tx="48.154974488819335" ty="-21.90784045581995">
-            <y:Point x="2916.6661833539715" y="676.522184185392"/>
+          <y:Path sx="-71.42665318740956" sy="0.0" tx="26.727073946263317" ty="-21.973791699452704">
+            <y:Point x="3150.0" y="669.4013039189365"/>
+            <y:Point x="3150.0" y="630.0"/>
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-219.3853727991791" xml:space="preserve" y="-11.649647759302752">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="-208.35088328115626" y="-41.59326171875">
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -2660,12 +2676,14 @@ core:description<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSi
     <edge id="e95" source="n87" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-71.41155406823646" sy="8.768767662615232" tx="26.739039628912906" ty="-22.031291966483536">
-            <y:Point x="2894.5069385646116" y="638.7687676626152"/>
+          <y:Path sx="-71.44011172727596" sy="11.960875732856266" tx="26.385744600656835" ty="-16.32868735887564">
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-230.48232917823407" xml:space="preserve" y="-11.800751380353518">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="-173.65772666357088" y="-2.0">
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -2673,13 +2691,17 @@ core:description<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSi
     <edge id="e96" source="n84" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-72.55097551356266" sy="-3.0312138324353555" tx="51.271793059665015" ty="-15.249850565891279">
-            <y:Point x="2940.0" y="729.754890533393"/>
-            <y:Point x="2940.0" y="840.0"/>
+          <y:Path sx="-72.56208239356283" sy="0.0" tx="26.03523510893774" ty="-22.015634728309465">
+            <y:Point x="3150.0" y="720.0"/>
+            <y:Point x="3150.0" y="676.2779151804943"/>
+            <y:Point x="3150.0" y="630.0"/>
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-207.16237765018786" xml:space="preserve" y="-11.375142819662528">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="-207.25395945303126" y="-92.0">
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -2687,13 +2709,16 @@ core:description<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSi
     <edge id="e97" source="n85" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-73.72785782799338" sy="-3.9741843616436654" tx="51.30641390174196" ty="-3.388996279093476">
-            <y:Point x="2963.2265001730425" y="780.0"/>
-            <y:Point x="2961.9427655292316" y="851.8608542867978"/>
+          <y:Path sx="-73.71781767064795" sy="-7.1407915923311975" tx="26.729251278335596" ty="-22.006825944595448">
+            <y:Point x="3150.0" y="558.4193758099616"/>
+            <y:Point x="3150.0" y="630.0"/>
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-194.96646588845033" xml:space="preserve" y="-11.80078125">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="-206.06084421865626" y="69.58062744140625">
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -2701,13 +2726,16 @@ core:description<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSi
     <edge id="e98" source="n86" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-74.63091827196149" sy="-5.057712254919579" tx="51.251111846900585" ty="9.82405143050778">
-            <y:Point x="2981.9788247489787" y="831.122961192712"/>
-            <y:Point x="2981.5553477364133" y="865.0054960469027"/>
+          <y:Path sx="-74.65165254652447" sy="-10.63322732533726" tx="26.533933230720322" ty="-22.014218088216012">
+            <y:Point x="3150.0" y="499.86002220171866"/>
+            <y:Point x="3150.0" y="630.0"/>
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-185.16235195338822" xml:space="preserve" y="-11.800805897131795">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="-205.16435984365626" y="128.13998413085938">
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -2715,13 +2743,14 @@ core:description<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSi
     <edge id="e99" source="n88" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-76.06114095206829" sy="0.2882081627005846" tx="50.888530489818095" ty="19.6014348787304">
-            <y:Point x="2981.4980070029264" y="887.2481500246923"/>
-            <y:Point x="2981.4665251020897" y="875.2926432462866"/>
+          <y:Path sx="-76.06041186645825" sy="2.423762373798013" tx="27.283382142662504" ty="-21.981787135225545">
+            <y:Point x="3150.0" y="780.0"/>
+            <y:Point x="3150.0" y="729.3073323505894"/>
+            <y:Point x="3150.0" y="630.0"/>
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-184.20789622821576" xml:space="preserve" y="-11.325998170204912">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -2874,21 +2903,7 @@ a-lite:hasCopy<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" d
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e111" source="n3" target="n3">
-      <data key="d10">
-        <y:PolyLineEdge>
-          <y:Path sx="-75.58309611474112" sy="25.019898457030877" tx="74.41690388525888" ty="24.995715672814185">
-            <y:Point x="570.0" y="1290.0"/>
-            <y:Point x="720.0" y="1290.0"/>
-          </y:Path>
-          <y:LineStyle color="#000080" type="line" width="1.0"/>
-          <y:Arrows source="circle" target="delta"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000080" verticalTextPosition="bottom" visible="true" width="230.78125" x="-40.390625" xml:space="preserve" y="53.1793212890625">:hasParentArchivalResourceSet<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
-          <y:BendStyle smoothed="false"/>
-        </y:PolyLineEdge>
-      </data>
-    </edge>
-    <edge id="e112" source="n113" target="n114">
+    <edge id="e111" source="n113" target="n114">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -2899,7 +2914,7 @@ a-lite:hasCopy<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" d
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e113" source="n113" target="n115">
+    <edge id="e112" source="n113" target="n115">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-52.937365912932364" sy="23.67548825031662" tx="0.0" ty="0.0">
@@ -2916,7 +2931,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e114" source="n113" target="n116">
+    <edge id="e113" source="n113" target="n116">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="-44.6862591027957" ty="1.695032180896277"/>
@@ -2927,7 +2942,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e115" source="n113" target="n117">
+    <edge id="e114" source="n113" target="n117">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -2940,7 +2955,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e116" source="n113" target="n72">
+    <edge id="e115" source="n113" target="n72">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-52.937365912932364" sy="-23.668056088488783" tx="57.824305227966306" ty="4.323683014684576">
@@ -2955,7 +2970,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e117" source="n113" target="n118">
+    <edge id="e116" source="n113" target="n118">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="37.062634087067636" sy="-23.684897790178326" tx="0.0" ty="0.0">
@@ -2969,7 +2984,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e118" source="n91" target="n112">
+    <edge id="e117" source="n91" target="n112">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="74.07087649386904" sy="-38.64409637495169" tx="0.0" ty="0.0"/>
@@ -2980,7 +2995,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e119" source="n112" target="n119">
+    <edge id="e118" source="n112" target="n119">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="64.72505442647844" sy="5.217980161493415" tx="-9.884597646037037" ty="5.217980161493415"/>
@@ -2991,7 +3006,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e120" source="n112" target="n98">
+    <edge id="e119" source="n112" target="n98">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="30.0" sy="25.076194814331757" tx="0.0" ty="0.0">
@@ -3006,22 +3021,31 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e121" source="n120" target="n4">
+    <edge id="e120" source="n120" target="n4">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-76.0843805517543" sy="5.849793817790214" tx="-4.105753736062979" ty="21.996596388499825">
-            <y:Point x="3120.0" y="950.8212805700263"/>
-            <y:Point x="3120.0" y="911.6243484006452"/>
-            <y:Point x="2862.7676793136097" y="910.9366829239893"/>
+          <y:Path sx="-76.03666607029527" sy="-7.909002258846783" tx="27.283382142662504" ty="-21.997103418652614">
+            <y:Point x="3150.0" y="450.0"/>
+            <y:Point x="3150.0" y="450.0"/>
+            <y:Point x="3150.0" y="630.0"/>
+            <y:Point x="2894.3680576564375" y="630.0"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="117.8125" x="-291.43793768694513" xml:space="preserve" y="-51.34155465018273">rdfs:subClassOf<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="-38.958206172525024" y="-32.0">
+            <y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="30.0" distanceToCenter="true" position="right" ratio="0.5" segment="0"/>
+            </y:ModelParameter>
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e122" source="n73" target="n113">
+    <edge id="e121" source="n73" target="n113">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="61.92422475437343" sy="-21.981032648985547" tx="-22.937365912932364" ty="-15.202361060928354">
@@ -3037,7 +3061,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e123" source="n113" target="n121">
+    <edge id="e122" source="n113" target="n121">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="5.7562180662844185" sy="-14.498191612832784" tx="-1.3064160207832174" ty="22.02074887559013"/>
@@ -3048,7 +3072,7 @@ core:description
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e124" source="n4" target="n42">
+    <edge id="e123" source="n4" target="n42">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-51.24791475625034" sy="14.750149434108721" tx="3.537375603306373" ty="-21.504101547767164">
@@ -3065,7 +3089,7 @@ a-dd:transcript<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" 
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e125" source="n25" target="n13">
+    <edge id="e124" source="n25" target="n13">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-12.979092290988092" sy="22.019372634523393" tx="30.0" ty="-21.07401497965475">
@@ -3077,6 +3101,34 @@ a-dd:transcript<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" 
           <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="62.8046875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#008000" verticalTextPosition="bottom" visible="true" width="209.4375" x="-277.0931965293539" xml:space="preserve" y="15.9305419921875">l0:positionInSequence
 :definitiveSequenceNumber
 :temporarySequenceNumber<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/></y:LabelModel><y:ModelParameter><y:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.36909371158674115" segment="1"/></y:ModelParameter><y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e125" source="n113" target="n122">
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="37.062634087067636" sy="23.70631934851602" tx="0.0" ty="0.0">
+            <y:Point x="3570.0" y="240.0"/>
+          </y:Path>
+          <y:LineStyle color="#000080" type="line" width="1.0"/>
+          <y:Arrows source="circle" target="delta"/>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="centered" modelPosition="center" preferredPlacement="anywhere" ratio="0.5" textColor="#000080" verticalTextPosition="bottom" visible="true" width="143.640625" x="88.80209568310283" xml:space="preserve" y="82.79786682128906">a-lite:hasTechnique<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e126" source="n91" target="n91">
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="-45.92912350613096" sy="38.6664648024248" tx="-105.92912350613096" ty="35.3467642861126">
+            <y:Point x="3330.0" y="1560.0"/>
+            <y:Point x="3270.0" y="1560.0"/>
+            <y:Point x="3270.0" y="1560.0"/>
+          </y:Path>
+          <y:LineStyle color="#000080" type="line" width="1.0"/>
+          <y:Arrows source="circle" target="delta"/>
+          <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasLineColor="false" height="23.6015625" horizontalTextPosition="center" iconTextGap="4" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000080" verticalTextPosition="bottom" visible="true" width="206.765625" x="-163.3828125" xml:space="preserve" y="59.3656005859375">:hasParentArchivalResource<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/></y:LabelModel><y:ModelParameter><y:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.0" segment="-1"/></y:ModelParameter><y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>

@@ -516,17 +516,17 @@ cis:isMemberOfColCultEnt rdf:type owl:ObjectProperty .
                            "unstable"@en .
 
 
-###  https://w3id.org/arco/archives/ontology/archival-resource/hasParentArchivalResourceSet
-:hasParentArchivalResourceSet rdf:type owl:ObjectProperty ;
-                              rdfs:domain :ArchivalResourceSet ;
-                              rdfs:range :ArchivalResourceSet ;
-                              rdfs:comment "Questa proprietà mette in relazione un complesso archivistico con il complesso di livello superiore."@it ,
-                                           "This property relates an archival complex to the higher-level complex."@en ;
-                              rdfs:isDefinedBy <https://w3id.org/arco/archives/ontology/archival-resource> ;
-                              rdfs:label "ha complesso archivistico superiore"@it ,
-                                         "has super archival resource set"@en ;
-                              owl:versionInfo "instabile"@it ,
-                                              "unstable"@en .
+###  https://w3id.org/arco/archives/ontology/archival-resource/hasParentArchivalResource
+:hasParentArchivalResource rdf:type owl:ObjectProperty ;
+                           rdfs:domain :ArchivalResource ;
+                           rdfs:range :ArchivalResource ;
+                           rdfs:comment "Questa proprietà mette in relazione un complesso archivistico con il complesso di livello superiore."@it ,
+                                        "This property relates an archival complex to the higher-level complex."@en ;
+                           rdfs:isDefinedBy <https://w3id.org/arco/archives/ontology/archival-resource> ;
+                           rdfs:label "ha complesso archivistico superiore"@it ,
+                                      "has super archival resource set"@en ;
+                           owl:versionInfo "instabile"@it ,
+                                           "unstable"@en .
 
 
 ###  https://w3id.org/arco/archives/ontology/archival-resource/hasPurpose
@@ -1122,6 +1122,10 @@ cis:CulturalEntity rdf:type owl:Class .
                                     owl:allValuesFrom :CopyOrOriginalRelation
                                   ] ,
                                   [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasParentArchivalResource ;
+                                    owl:allValuesFrom :ArchivalResource
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
                                     owl:onProperty <https://w3id.org/arco/ontology/arco-lite/hasAuthor> ;
                                     owl:allValuesFrom l0:Agent
                                   ] ,
@@ -1213,8 +1217,8 @@ cis:CulturalEntity rdf:type owl:Class .
                      rdfs:subClassOf cis:CollectionCulEnt ,
                                      :ArchivalResource ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty :hasParentArchivalResourceSet ;
-                                       owl:allValuesFrom :ArchivalResourceSet
+                                       owl:onProperty :hasParentArchivalResource ;
+                                       owl:allValuesFrom :ArchivalResource
                                      ] ,
                                      [ rdf:type owl:Restriction ;
                                        owl:onProperty :totalExtentInLinearMeters ;
